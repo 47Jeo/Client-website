@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Custom Builds</title>
+
+        <!-- jQuery UI CSS -->
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+        <!-- Link to CSS -->
+        <link rel="stylesheet" href="style.css">
+
+        <!-- jQuery -->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+        <!-- jQuery UI -->
+        <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+        <!-- Link to JavaScript -->
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+
+        <header id="main-header">
+            <h1>Bonilla Carpentry</h1>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Our Work</a>
+                <a href="custom.html">Custom Builds</a>
+                <a href="about.html">Our Story</a>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Custom Projects</h2>
+            <p>We design and build custom woodworking projects to fit your exact needs. From dining tables to full kitchen cabinets, we bring your ideas to life.</p>
+            <img src="custom1.jpg" alt="Custom woodworking project">
+
+            <h3>Request a Free Consultation</h3>
+            <p>Fill out the form below and we will get back to you to discuss your project.</p>
+
+            <!-- Quote Request Form with jQuery UI Datepicker Widget -->
+            <form id="quote-form">
+
+                <label for="client-name">Your Name:</label>
+                <input type="text" id="client-name" name="client-name" placeholder="Enter your name">
+
+                <label for="client-email">Email Address:</label>
+                <input type="text" id="client-email" name="client-email" placeholder="Enter your email">
+
+                <label for="project-type">Project Type:</label>
+                <select id="project-type" name="project-type">
+                    <option value="">-- Select a type --</option>
+                    <option value="furniture">Custom Furniture</option>
+                    <option value="cabinets">Cabinet Making</option>
+                    <option value="trim">Trim &amp; Molding</option>
+                    <option value="repair">Repair &amp; Restoration</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="project-details">Project Description:</label>
+                <textarea id="project-details" name="project-details" placeholder="Describe your project..."></textarea>
+
+                <label for="consultation-date">Preferred Consultation Date:</label>
+                <input type="text" id="consultation-date" name="consultation-date" placeholder="Click to select a date" readonly>
+
+                <button type="button" onclick="submitQuote()">Submit Request</button>
+
+            </form>
+        </main>
+
+        <footer id="main-footer">
+            <p>&copy; 2026 Bonilla Carpentry</p>
+        </footer>
+
+    </body>
+
+</html>
